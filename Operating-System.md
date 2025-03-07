@@ -12,7 +12,7 @@
 
 - CentOS
 
-## Navigation in FileSystem
+## Navigation across FileSystem
 
 ## Package Management
 

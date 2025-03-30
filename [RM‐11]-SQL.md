@@ -1,4 +1,7 @@
-Create
-Insert
-Update
-Join
+* Create
+
+* Insert
+
+* Update
+
+* Join
